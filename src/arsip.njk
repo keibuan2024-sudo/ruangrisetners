@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+title: Semua Artikel
+description: Daftar lengkap seluruh artikel Ruang Riset Ners, diurutkan dari yang terbaru.
+permalink: /arsip/index.html
+eleventyExcludeFromCollections: true
+bodyClass: is-archive
+---
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="/">Beranda</a></li><li aria-current="page"><span>Semua Artikel</span></li></ol>
+  </nav>
+</div>
+<section class="wrap-narrow block">
+  <header class="archive-head">
+    <p class="eyebrow">Arsip</p>
+    <h1>Semua Artikel</h1>
+    <p>{{ collections.posts.length }} artikel diterbitkan.</p>
+  </header>
+  {% for g in collections.postsByYear %}
+  <h2 class="archive-year">{{ g.year }} <small>{{ g.posts.length }} artikel</small></h2>
+  <ul class="archive-list">
+    {% for p in g.posts %}<li><time datetime="{{ p.date | isoDate }}">{{ p.date | tanggalPendek }}</time><a href="{{ p.url | pretty }}">{{ p.data.title }}</a></li>{% endfor %}
+  </ul>
+  {% endfor %}
+</section>

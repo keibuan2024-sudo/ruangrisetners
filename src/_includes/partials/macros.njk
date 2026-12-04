@@ -1,0 +1,61 @@
+{#- Kumpulan komponen tampilan yang dipakai ulang -#}
+
+{% macro thumb(p, w=640, eager=false, cls="") %}
+{%- set img = p.data.image or p.data.autoImage -%}
+{%- set mainTag = (p.data.tags | cleanTags)[0] or "Artikel" -%}
+{%- if img -%}
+<img class="thumb {{ cls }}" src="{{ img | thumb(w) }}" alt="{{ (p.data.imageAlt or p.data.title) | attr }}" width="640" height="360" {% if eager %}fetchpriority="high"{% else %}loading="lazy"{% endif %} decoding="async">
+{%- else -%}
+<span class="thumb thumb-ph {{ cls }}" style="--h: {{ mainTag | hue }}" aria-hidden="true"><span>{{ mainTag | initial }}</span></span>
+{%- endif -%}
+{% endmacro %}
+
+{% macro catLink(p) %}
+{%- set mainTag = (p.data.tags | cleanTags)[0] -%}
+{%- if mainTag -%}<a class="cat" style="--h: {{ mainTag | hue }}" href="/kategori/{{ mainTag | slug }}/">{{ mainTag }}</a>{%- endif -%}
+{% endmacro %}
+
+{% macro card(p, variant="grid", eager=false) %}
+<article class="card card-{{ variant }}">
+  <a class="card-media" href="{{ p.url | pretty }}" tabindex="-1" aria-hidden="true">{{ thumb(p, 960 if variant == "hero" else 640, eager) }}</a>
+  <div class="card-body">
+    {{ catLink(p) }}
+    <h3 class="card-title"><a href="{{ p.url | pretty }}">{{ p.data.title }}</a></h3>
+    {% if variant == "hero" or variant == "grid" %}
+    <p class="card-excerpt">{{ (p.data.description or p.data.metaDescription) | excerpt(140 if variant == "grid" else 200) }}</p>
+    {% endif %}
+    <p class="meta"><time datetime="{{ p.date | isoDate }}">{{ p.date | tanggalPendek }}</time><span aria-hidden="true">·</span><span>{{ p.data.readMinutes }} menit baca</span></p>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro ad(site, slotName, format="auto", extraClass="") %}
+{%- set slot = site.adsense.slots[slotName] -%}
+{%- if site.adsense.client and slot -%}
+<div class="ad ad-{{ slotName }} {{ extraClass }}" aria-label="Iklan">
+  <span class="ad-label">Iklan</span>
+  {%- if format == "fluid" %}
+  <ins class="adsbygoogle" style="display:block" data-ad-format="fluid" data-ad-layout-key="-6t+ed+2i-1n-4w" data-ad-client="{{ site.adsense.client }}" data-ad-slot="{{ slot }}"></ins>
+  {%- elif format == "multiplex" %}
+  <ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed" data-ad-client="{{ site.adsense.client }}" data-ad-slot="{{ slot }}"></ins>
+  {%- else %}
+  <ins class="adsbygoogle" style="display:block" data-ad-client="{{ site.adsense.client }}" data-ad-slot="{{ slot }}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  {%- endif %}
+  <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+</div>
+{%- endif -%}
+{% endmacro %}
+
+{% macro pager(base, pageNumber, totalPages) %}
+{% if totalPages > 1 %}
+<nav class="pager" aria-label="Halaman">
+  {% if pageNumber > 0 %}
+  <a class="pager-btn" rel="prev" href="{{ base if pageNumber == 1 else base + 'page/' + pageNumber + '/' }}">← Sebelumnya</a>
+  {% else %}<span class="pager-btn is-disabled">← Sebelumnya</span>{% endif %}
+  <span class="pager-info">Halaman {{ pageNumber + 1 }} dari {{ totalPages }}</span>
+  {% if pageNumber + 1 < totalPages %}
+  <a class="pager-btn" rel="next" href="{{ base }}page/{{ pageNumber + 2 }}/">Berikutnya →</a>
+  {% else %}<span class="pager-btn is-disabled">Berikutnya →</span>{% endif %}
+</nav>
+{% endif %}
+{% endmacro %}

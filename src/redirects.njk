@@ -1,0 +1,14 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+# Pengalihan otomatis dari alamat lama Blogger ke alamat baru
+/feeds/posts/default /feed.xml 301
+/feeds/posts/default/* /feed.xml 301
+/feeds/* /feed.xml 301
+/search/label/ /arsip/ 301
+{% for t in collections.tagList -%}
+/search/label/{{ t.name | urlencode | replace("+", "%20") }} /kategori/{{ t.slug }}/ 301
+{% endfor -%}
+/search/label/* /arsip/ 302
+/p/index.html / 301

@@ -1,0 +1,6 @@
+---
+permalink: /search.json
+eleventyExcludeFromCollections: true
+---
+[{% for p in collections.posts %}{"t":{{ p.data.title | json | safe }},"u":{{ (p.url | pretty) | json | safe }},"d":{{ (p.data.description or p.data.metaDescription) | json | safe }},"c":{{ (p.data.tags | cleanTags) | json | safe }},"dt":{{ (p.date | tanggalPendek) | json | safe }},"i":{{ ((p.data.image or p.data.autoImage) | thumb(320)) | json | safe }}}{% if not loop.last %},{% endif %}
+{% endfor %}]

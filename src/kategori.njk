@@ -1,0 +1,34 @@
+---
+layout: layouts/base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: collections.tagPages
+  size: 1
+  alias: tp
+permalink: "/kategori/{{ tp.slug }}/{% if tp.pageNumber > 0 %}page/{{ tp.pageNumber + 1 }}/{% endif %}index.html"
+eleventyComputed:
+  title: "{{ tp.tag }}{% if tp.pageNumber > 0 %} - Halaman {{ tp.pageNumber + 1 }}{% endif %}"
+  description: "Kumpulan artikel {{ tp.tag }} di {{ site.title }}: {{ tp.count }} artikel tentang {{ tp.tag | lower }}."
+  robots: "{% if tp.pageNumber > 0 %}noindex, follow{% endif %}"
+bodyClass: is-archive
+---
+{%- from "partials/macros.njk" import card, ad, pager with context -%}
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="/">Beranda</a></li><li aria-current="page"><span>{{ tp.tag }}</span></li></ol>
+  </nav>
+</div>
+<section class="wrap block">
+  <header class="archive-head" style="--h: {{ tp.tag | hue }}">
+    <p class="eyebrow">Kategori</p>
+    <h1>{{ tp.tag }}</h1>
+    <p>{{ tp.count }} artikel{% if tp.totalPages > 1 %} · halaman {{ tp.pageNumber + 1 }} dari {{ tp.totalPages }}{% endif %}</p>
+  </header>
+  <div class="grid grid-3">
+    {% for p in tp.posts %}
+      {{ card(p, "grid", loop.first) }}
+      {% if loop.index == 3 %}{{ ad(site, "infeed", "fluid", "ad-card") }}{% endif %}
+    {% endfor %}
+  </div>
+  {{ pager("/kategori/" + tp.slug + "/", tp.pageNumber, tp.totalPages) }}
+</section>

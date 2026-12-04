@@ -1,0 +1,22 @@
+---
+title: Kontak
+description: Hubungi redaksi Ruang Riset Ners untuk pertanyaan, koreksi artikel, atau kerja sama.
+---
+<p>Kami senang mendengar dari Anda, baik pertanyaan, masukan, koreksi artikel, maupun tawaran kerja sama.</p>
+
+{% if site.author.email %}
+<p class="contact-card">
+  <strong>Email redaksi</strong><br>
+  <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+</p>
+{% else %}
+<p class="contact-card"><strong>Email redaksi</strong><br>Segera tersedia.</p>
+{% endif %}
+
+{% if site.social.whatsapp %}<p><a class="btn" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener">Hubungi lewat WhatsApp</a></p>{% endif %}
+
+<h2>Koreksi artikel</h2>
+<p>Bila menemukan informasi yang keliru, sertakan judul atau tautan artikel serta sumber rujukan yang mendukung koreksi Anda. Kami akan meninjaunya secepat mungkin.</p>
+
+<h2>Penting</h2>
+<p>Kami tidak dapat memberikan konsultasi medis pribadi melalui email. Untuk keluhan kesehatan, silakan hubungi dokter atau fasilitas kesehatan terdekat.</p>

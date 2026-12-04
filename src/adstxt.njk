@@ -1,0 +1,7 @@
+---
+permalink: /ads.txt
+eleventyExcludeFromCollections: true
+---
+{% if site.adsense.client %}google.com, {{ site.adsense.client | replace("ca-", "") }}, DIRECT, f08c47fec0942fa0
+{% else %}# Isi "adsense.client" di src/_data/site.json, maka baris AdSense akan muncul otomatis di sini.
+{% endif %}

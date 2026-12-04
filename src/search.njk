@@ -1,0 +1,23 @@
+---
+layout: layouts/base.njk
+title: Pencarian
+description: Cari artikel kesehatan dan riset keperawatan di Ruang Riset Ners.
+permalink: /search.html
+robots: noindex, follow
+eleventyExcludeFromCollections: true
+bodyClass: is-search
+---
+<section class="wrap-narrow block">
+  <header class="archive-head">
+    <p class="eyebrow">Pencarian</p>
+    <h1>Cari artikel</h1>
+  </header>
+  <form class="search-page-form" action="/search" method="get" role="search">
+    <label class="sr-only" for="sp-q">Kata kunci</label>
+    <input id="sp-q" type="search" name="q" placeholder="Contoh: hipertensi, stunting, metodologi…" autocomplete="off">
+    <button type="submit">Cari</button>
+  </form>
+  <p class="search-summary" aria-live="polite"></p>
+  <div class="search-page-results"></div>
+  <noscript><p>Pencarian membutuhkan JavaScript. Silakan buka <a href="/arsip/">daftar semua artikel</a>.</p></noscript>
+</section>

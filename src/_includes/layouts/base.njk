@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+{%- set pageTitle = (title + " - " + site.title) if title and page.url != "/" else (site.title + " - " + site.tagline) -%}
+{%- set pageDesc = description or metaDescription or site.description -%}
+{%- set canonical = (page.url | abs(site.url)) -%}
+{%- set ogImage = (image or autoImage or "/assets/img/og-default.png") | abs(site.url) -%}
+<html lang="{{ site.language }}" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ pageDesc | attr }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="robots" content="{{ robots or 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' }}">
+<meta name="theme-color" content="#0f766e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1417" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+{% if site.googleSiteVerification %}<meta name="google-site-verification" content="{{ site.googleSiteVerification }}">{% endif %}
+
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:locale" content="{{ site.locale }}">
+<meta property="og:type" content="{{ 'article' if layout == 'layouts/post.njk' else 'website' }}">
+<meta property="og:title" content="{{ (title or site.title) | attr }}">
+<meta property="og:description" content="{{ pageDesc | attr }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ ogImage }}">
+<meta property="og:image:alt" content="{{ (imageAlt or title or site.title) | attr }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ (title or site.title) | attr }}">
+<meta name="twitter:description" content="{{ pageDesc | attr }}">
+<meta name="twitter:image" content="{{ ogImage }}">
+{% if layout == "layouts/post.njk" %}
+<meta property="article:published_time" content="{{ page.date | isoDate }}">
+{% if updated %}<meta property="article:modified_time" content="{{ updated | isoDate }}">{% endif %}
+{% for t in tags | cleanTags %}<meta property="article:tag" content="{{ t | attr }}">
+{% endfor %}
+{% endif %}
+
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<script>
+/* Pasang tema terang/gelap sebelum halaman tampil (mencegah kedip) */
+(function(){try{var s=localStorage.getItem("rrn-theme");var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",s==="dark"||(!s&&d)?"dark":"light");var f=localStorage.getItem("rrn-fs");if(f)document.documentElement.style.setProperty("--article-scale",f);}catch(e){}})();
+</script>
+<link rel="stylesheet" href="/assets/css/style.css?v={{ build.version }}">
+
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.title | json | safe }},
+  "url": {{ (site.url + "/") | json | safe }},
+  "description": {{ site.description | json | safe }},
+  "inLanguage": "id-ID",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": { "@type": "EntryPoint", "urlTemplate": {{ (site.url + "/search?q={search_term_string}") | json | safe }} },
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+{% endif %}
+
+{% if site.adsense.client %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense.client }}" crossorigin="anonymous"></script>
+{% endif %}
+{% if site.googleAnalyticsId %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.googleAnalyticsId }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","{{ site.googleAnalyticsId }}");</script>
+{% endif %}
+</head>
+<body class="{{ bodyClass or '' }}">
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+{% include "partials/header.njk" %}
+
+<main id="konten" tabindex="-1">
+{{ content | safe }}
+</main>
+
+{% include "partials/footer.njk" %}
+
+<button class="to-top" type="button" aria-label="Kembali ke atas" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7m7-7l7 7M12 5v14" /></svg>
+</button>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="/assets/js/main.js?v={{ build.version }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}/</loc>{% if collections.posts.length %}<lastmod>{{ collections.posts[0].date | isoDate }}</lastmod>{% endif %}</url>
+  {% for p in collections.posts %}
+  <url><loc>{{ p.url | abs(site.url) }}</loc><lastmod>{{ (p.data.updated or p.date) | isoDate }}</lastmod></url>
+  {% endfor %}
+  {% for p in collections.halaman %}
+  <url><loc>{{ p.url | abs(site.url) }}</loc></url>
+  {% endfor %}
+  {% for t in collections.tagList %}
+  <url><loc>{{ site.url }}/kategori/{{ t.slug }}/</loc></url>
+  {% endfor %}
+  <url><loc>{{ site.url }}/arsip/</loc></url>
+</urlset>

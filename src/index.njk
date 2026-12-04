@@ -1,0 +1,85 @@
+---
+layout: layouts/base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: collections.posts
+  size: 12
+  alias: list
+permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
+eleventyComputed:
+  title: "{% if pagination.pageNumber > 0 %}Artikel Terbaru - Halaman {{ pagination.pageNumber + 1 }}{% endif %}"
+  robots: "{% if pagination.pageNumber > 0 %}noindex, follow{% endif %}"
+bodyClass: is-home
+---
+{%- from "partials/macros.njk" import card, ad, pager with context -%}
+{%- set all = collections.posts -%}
+
+{% if pagination.pageNumber == 0 %}
+  {% if all.length == 0 %}
+  <section class="wrap empty">
+    <h1>Selamat datang di {{ site.title }}</h1>
+    <p>Belum ada artikel. Tambahkan artikel pertama Anda di folder <code>src/posts</code> atau lewat Pages CMS.</p>
+  </section>
+  {% else %}
+  {%- set feat = all | featured -%}
+  {%- set lead = feat[0] or all[0] -%}
+  {%- set sideList = all | without([lead]) | limit(4) -%}
+  {%- set heroSet = [lead].concat(sideList) -%}
+
+  <h1 class="sr-only">{{ site.title }}: {{ site.tagline }}</h1>
+
+  <section class="wrap hero" aria-label="Sorotan utama">
+    <div class="hero-lead">{{ card(lead, "hero", true) }}</div>
+    <div class="hero-side">
+      <p class="eyebrow">Sorotan Hari Ini</p>
+      {% for p in sideList %}{{ card(p, "row") }}{% endfor %}
+    </div>
+  </section>
+
+  <div class="wrap">{{ ad(site, "atas", "auto", "ad-home") }}</div>
+
+  {%- set rest = list | without(heroSet) -%}
+  {% if rest.length %}
+  <section class="wrap block" aria-labelledby="latest-title">
+    <div class="section-head">
+      <h2 id="latest-title">Artikel Terbaru</h2>
+      <a class="more" href="/arsip/">Semua artikel →</a>
+    </div>
+    <div class="grid grid-3">
+      {% for p in rest %}
+        {{ card(p, "grid") }}
+        {% if loop.index == 3 %}{{ ad(site, "infeed", "fluid", "ad-card") }}{% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% for catName in site.categoriesHighlight %}
+    {%- set catPosts = all | withTag(catName) | limit(4) -%}
+    {% if catPosts.length %}
+    <section class="wrap block cat-block" style="--h: {{ catName | hue }}" aria-labelledby="cat-{{ catName | slug }}">
+      <div class="section-head">
+        <h2 id="cat-{{ catName | slug }}"><span class="dot" aria-hidden="true"></span>{{ catName }}</h2>
+        <a class="more" href="/kategori/{{ catName | slug }}/">Lihat semua →</a>
+      </div>
+      <div class="grid grid-4">
+        {% for p in catPosts %}{{ card(p, "grid") }}{% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  {% endfor %}
+
+  {{ pager("/", pagination.pageNumber, pagination.pages.length) }}
+  {% endif %}
+{% else %}
+  <section class="wrap block">
+    <div class="section-head"><h1>Artikel Terbaru <small>Halaman {{ pagination.pageNumber + 1 }}</small></h1></div>
+    <div class="grid grid-3">
+      {% for p in list %}
+        {{ card(p, "grid") }}
+        {% if loop.index == 3 %}{{ ad(site, "infeed", "fluid", "ad-card") }}{% endif %}
+      {% endfor %}
+    </div>
+    {{ pager("/", pagination.pageNumber, pagination.pages.length) }}
+  </section>
+{% endif %}

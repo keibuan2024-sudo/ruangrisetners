@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+bodyClass: is-page
+---
+{%- from "partials/macros.njk" import ad with context -%}
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="/">Beranda</a></li><li aria-current="page"><span>{{ title }}</span></li></ol>
+  </nav>
+</div>
+<article class="page-article wrap-narrow">
+  <header class="page-header">
+    <h1 class="post-title">{{ title }}</h1>
+    {% if description %}<p class="post-lead">{{ description }}</p>{% endif %}
+    {% if updated %}<p class="meta">Terakhir diperbarui: <time datetime="{{ updated | isoDate }}">{{ updated | tanggal }}</time></p>{% endif %}
+  </header>
+  <div class="prose">
+    {{ content | headingIds | safe }}
+  </div>
+</article>

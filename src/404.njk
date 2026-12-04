@@ -1,0 +1,26 @@
+---
+layout: layouts/base.njk
+title: Halaman Tidak Ditemukan
+permalink: /404.html
+robots: noindex, nofollow
+eleventyExcludeFromCollections: true
+bodyClass: is-404
+---
+{%- from "partials/macros.njk" import card with context -%}
+<section class="wrap-narrow block notfound">
+  <p class="big404" aria-hidden="true">404</p>
+  <h1>Halaman tidak ditemukan</h1>
+  <p>Maaf, halaman yang Anda cari mungkin sudah dipindahkan atau alamatnya salah ketik. Coba cari artikelnya di bawah ini.</p>
+  <form class="search-page-form" action="/search" method="get" role="search">
+    <label class="sr-only" for="nf-q">Kata kunci</label>
+    <input id="nf-q" type="search" name="q" placeholder="Cari artikel…">
+    <button type="submit">Cari</button>
+  </form>
+  <p><a class="btn" href="/">← Kembali ke Beranda</a></p>
+</section>
+{% if collections.posts.length %}
+<section class="wrap block">
+  <div class="section-head"><h2>Artikel terbaru</h2></div>
+  <div class="grid grid-4">{% for p in collections.posts | limit(4) %}{{ card(p, "grid") }}{% endfor %}</div>
+</section>
+{% endif %}

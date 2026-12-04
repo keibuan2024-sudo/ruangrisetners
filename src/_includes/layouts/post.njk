@@ -1,0 +1,205 @@
+---
+layout: layouts/base.njk
+bodyClass: is-post
+---
+{%- from "partials/macros.njk" import card, catLink, ad with context -%}
+{%- set body = content | bloggerImages | headingIds -%}
+{%- set tocItems = body | toc -%}
+{%- set myTags = tags | cleanTags -%}
+{%- set mainTag = myTags[0] -%}
+{%- set related = collections.posts | related(collections.posts | findByUrl(page.url), 6) -%}
+{%- set bacaJugaPost = related[0] -%}
+{%- set canonical = page.url | abs(site.url) -%}
+{%- set authorName = author or site.author.name -%}
+
+{%- set bacaJugaHtml -%}
+{% if bacaJugaPost %}
+<aside class="baca-juga" aria-label="Baca juga">
+  <span class="bj-label">Baca Juga</span>
+  <a href="{{ bacaJugaPost.url | pretty }}">{{ bacaJugaPost.data.title }}</a>
+</aside>
+{% endif %}
+{%- endset -%}
+{%- set adTengah1 = ad(site, "tengah1", "auto", "ad-inline") -%}
+{%- set adTengah2 = ad(site, "tengah2", "auto", "ad-inline") -%}
+
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Beranda</a></li>
+      {% if mainTag %}<li><a href="/kategori/{{ mainTag | slug }}/">{{ mainTag }}</a></li>{% endif %}
+      <li aria-current="page"><span>{{ title }}</span></li>
+    </ol>
+  </nav>
+</div>
+
+<article class="post wrap" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post-header">
+    {% if mainTag %}<a class="cat" style="--h: {{ mainTag | hue }}" href="/kategori/{{ mainTag | slug }}/">{{ mainTag }}</a>{% endif %}
+    <h1 class="post-title" itemprop="headline">{{ title }}</h1>
+    {% if description %}<p class="post-lead">{{ description }}</p>{% endif %}
+
+    <div class="post-meta">
+      <span class="avatar" aria-hidden="true">{{ authorName | initial }}</span>
+      <div class="post-meta-text">
+        <span class="author" itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">{{ authorName }}</span></span>
+        <span class="meta">
+          <time datetime="{{ page.date | isoDate }}" itemprop="datePublished">{{ page.date | tanggal }}</time>
+          {% if updated %}<span aria-hidden="true">·</span><span>Diperbarui <time datetime="{{ updated | isoDate }}" itemprop="dateModified">{{ updated | tanggal }}</time></span>{% endif %}
+          <span aria-hidden="true">·</span><span>{{ readMinutes }} menit baca</span>
+        </span>
+      </div>
+      <div class="reader-tools" role="group" aria-label="Ukuran teks">
+        <button type="button" class="fs-btn" data-fs="-1" aria-label="Perkecil teks">A−</button>
+        <button type="button" class="fs-btn" data-fs="1" aria-label="Perbesar teks">A+</button>
+        <button type="button" class="fs-btn share-native" aria-label="Bagikan artikel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.9l7.6-4.4M8.2 13.1l7.6 4.4"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  {% if image %}
+  <figure class="post-hero">
+    <img src="{{ image | thumb(1200) }}" alt="{{ (imageAlt or title) | attr }}" width="1200" height="675" fetchpriority="high" decoding="async" itemprop="image">
+    {% if imageCaption %}<figcaption>{{ imageCaption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="post-grid">
+    <div class="post-main">
+      {{ ad(site, "atas", "auto", "ad-top") }}
+
+      {% if tocItems.length >= 2 %}
+      <details class="toc toc-inline" open>
+        <summary>Daftar Isi <span class="toc-count">{{ tocItems.length }} bagian</span></summary>
+        <ol>
+          {% for it in tocItems %}<li class="lv{{ it.level }}"><a href="#{{ it.id }}">{{ it.text }}</a></li>{% endfor %}
+        </ol>
+      </details>
+      {% endif %}
+
+      <div class="post-body prose" itemprop="articleBody">
+        {{ body | sisipkan([
+          { persen: 30, html: adTengah1 },
+          { persen: 55, html: bacaJugaHtml },
+          { persen: 80, html: adTengah2 }
+        ]) | safe }}
+      </div>
+
+      {% if myTags.length %}
+      <div class="post-tags" aria-label="Kategori">
+        <span>Topik:</span>
+        {% for t in myTags %}<a class="chip" style="--h: {{ t | hue }}" href="/kategori/{{ t | slug }}/">{{ t }}</a>{% endfor %}
+      </div>
+      {% endif %}
+
+      {% if site.showHealthDisclaimer and disclaimer !== false %}
+      <aside class="notice notice-health" role="note">
+        <strong>Catatan kesehatan</strong>
+        <p>Artikel ini bersifat edukatif dan tidak menggantikan diagnosis, saran, atau pengobatan dari dokter maupun tenaga kesehatan profesional. Bila Anda mengalami keluhan, segera konsultasikan dengan fasilitas kesehatan terdekat.</p>
+      </aside>
+      {% endif %}
+
+      <section class="share" aria-label="Bagikan artikel">
+        <h2 class="share-title">Bagikan artikel ini</h2>
+        {%- set enc = canonical | urlencode -%}
+        {%- set encT = title | urlencode -%}
+        <div class="share-row">
+          <a class="sh sh-wa" href="https://wa.me/?text={{ encT }}%20{{ enc }}" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="sh sh-tg" href="https://t.me/share/url?url={{ enc }}&amp;text={{ encT }}" target="_blank" rel="noopener">Telegram</a>
+          <a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ enc }}" target="_blank" rel="noopener">Facebook</a>
+          <a class="sh sh-x" href="https://twitter.com/intent/tweet?url={{ enc }}&amp;text={{ encT }}" target="_blank" rel="noopener">X</a>
+          <a class="sh sh-in" href="https://www.linkedin.com/sharing/share-offsite/?url={{ enc }}" target="_blank" rel="noopener">LinkedIn</a>
+          <button class="sh sh-copy" type="button" data-copy="{{ canonical }}">Salin tautan</button>
+        </div>
+      </section>
+
+      <section class="cite" aria-labelledby="cite-title">
+        <div class="cite-head">
+          <h2 id="cite-title">Cara mengutip artikel ini</h2>
+          <button class="sh sh-copy" type="button" data-copy-target="#cite-text">Salin</button>
+        </div>
+        <p id="cite-text">{{ authorName }}. ({{ page.date | apaDate }}). <em>{{ title }}</em>. {{ site.title }}. {{ canonical }}</p>
+        <small>Format APA edisi ke-7. Periksa kembali sesuai pedoman institusi Anda.</small>
+      </section>
+
+      {{ ad(site, "bawah", "auto", "ad-bottom") }}
+
+      <section class="author-box" aria-label="Tentang penulis">
+        <span class="avatar avatar-lg" aria-hidden="true">{{ authorName | initial }}</span>
+        <div>
+          <p class="author-kicker">Ditulis oleh</p>
+          <p class="author-name">{{ authorName }}</p>
+          <p class="author-bio">{{ authorBio or site.author.bio }}</p>
+        </div>
+      </section>
+    </div>
+
+    <aside class="post-aside" aria-label="Samping">
+      {{ ad(site, "sidebar", "auto", "ad-side") }}
+      {% set fresh = collections.posts | without([collections.posts | findByUrl(page.url)]) | limit(5) %}
+      {% if fresh.length %}
+      <section class="aside-list">
+        <p class="aside-title">Terbaru</p>
+        <ol class="numbered">
+          {% for p in fresh %}<li><a href="{{ p.url | pretty }}">{{ p.data.title }}</a><span class="meta">{{ p.date | tanggalPendek }}</span></li>{% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+      {% if tocItems.length >= 2 %}
+      <nav class="toc toc-side" aria-label="Daftar isi">
+        <p class="aside-title">Daftar Isi</p>
+        <ol>
+          {% for it in tocItems %}<li class="lv{{ it.level }}"><a href="#{{ it.id }}">{{ it.text }}</a></li>{% endfor %}
+        </ol>
+      </nav>
+      {% endif %}
+    </aside>
+  </div>
+</article>
+
+{% if related.length %}
+<section class="wrap related" aria-labelledby="related-title">
+  <div class="section-head"><h2 id="related-title">Artikel Terkait</h2></div>
+  <div class="grid grid-4">
+    {% for p in related | limit(4) %}{{ card(p, "grid") }}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<div class="wrap">{{ ad(site, "multiplex", "multiplex", "ad-multiplex") }}</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ canonical | json | safe }} },
+      "headline": {{ title | json | safe }},
+      "description": {{ (description or metaDescription) | json | safe }},
+      {% if image or autoImage %}"image": [{{ ((image or autoImage) | abs(site.url)) | json | safe }}],{% endif %}
+      "datePublished": {{ page.date | isoDate | json | safe }},
+      "dateModified": {{ (updated or page.date) | isoDate | json | safe }},
+      "inLanguage": "id-ID",
+      "articleSection": {{ (mainTag or "Artikel") | json | safe }},
+      "keywords": {{ myTags | join(", ") | json | safe }},
+      "author": { "@type": "Person", "name": {{ authorName | json | safe }} },
+      "publisher": {
+        "@type": "Organization",
+        "name": {{ site.title | json | safe }},
+        "logo": { "@type": "ImageObject", "url": {{ (site.url + "/assets/img/logo-512.png") | json | safe }} }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Beranda", "item": {{ (site.url + "/") | json | safe }} }
+        {% if mainTag %},{ "@type": "ListItem", "position": 2, "name": {{ mainTag | json | safe }}, "item": {{ (site.url + "/kategori/" + (mainTag | slug) + "/") | json | safe }} }{% endif %}
+        ,{ "@type": "ListItem", "position": {{ 3 if mainTag else 2 }}, "name": {{ title | json | safe }}, "item": {{ canonical | json | safe }} }
+      ]
+    }
+  ]
+}
+</script>
