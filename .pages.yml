@@ -1,0 +1,75 @@
+media:
+  input: src/images
+  output: /images
+
+content:
+  - name: posts
+    label: Artikel
+    type: collection
+    path: src/posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, tags]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Judul artikel
+        type: string
+        required: true
+      - name: description
+        label: Ringkasan singkat (muncul di Google, maks. 160 karakter)
+        type: text
+      - name: date
+        label: Tanggal terbit
+        type: date
+        options:
+          time: true
+      - name: tags
+        label: Kategori (yang pertama jadi kategori utama)
+        type: select
+        options:
+          multiple: true
+          creatable: true
+          values:
+            - Berita Kesehatan
+            - Riset Keperawatan
+            - Metodologi Penelitian
+            - Tips Sehat
+      - name: image
+        label: Gambar utama
+        type: image
+      - name: imageAlt
+        label: Keterangan gambar
+        type: string
+      - name: author
+        label: Nama penulis (kosongkan untuk "Tim Ruang Riset Ners")
+        type: string
+      - name: featured
+        label: Jadikan headline di beranda
+        type: boolean
+      - name: draft
+        label: Simpan sebagai draf (belum tayang)
+        type: boolean
+      - name: body
+        label: Isi artikel
+        type: rich-text
+
+  - name: pages
+    label: Halaman
+    type: collection
+    path: src/p
+    fields:
+      - name: title
+        label: Judul halaman
+        type: string
+        required: true
+      - name: description
+        label: Ringkasan singkat
+        type: text
+      - name: body
+        label: Isi halaman
+        type: rich-text
