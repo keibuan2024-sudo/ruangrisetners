@@ -1,22 +1,55 @@
 ---
 title: Tentang Kami
-description: Mengenal Ruang Riset Ners, ruang belajar dan berbagi informasi kesehatan serta riset keperawatan berbasis bukti untuk Indonesia.
+description: Rujukan bacaan kesehatan dan riset berbasis bukti yang berintegritas untuk tenaga kesehatan, mahasiswa, peneliti, dan masyarakat Indonesia.
 ---
 
-**Ruang Riset Ners** adalah media daring yang menyajikan berita kesehatan, ringkasan hasil penelitian, dan panduan metodologi riset keperawatan dengan bahasa yang mudah dipahami.
+**Ruang Riset Ners** adalah media daring yang menghadirkan berita kesehatan, ringkasan hasil penelitian, dan panduan metodologi riset dengan bahasa yang jelas dan mudah dipahami. Lahir dari dunia keperawatan, kami percaya bahwa riset yang baik tidak seharusnya berhenti di halaman jurnal ilmiah, tetapi harus sampai ke tangan orang-orang yang membutuhkannya.
 
-## Misi kami
+Kami ingin menjadi **rujukan bacaan yang berintegritas tinggi**: tempat Anda menemukan informasi yang akurat, bersumber jelas, dan dapat dipertanggungjawabkan.
 
-- Menerjemahkan hasil penelitian kesehatan menjadi informasi yang jelas dan bermanfaat.
-- Mendukung perawat, mahasiswa keperawatan, dan tenaga kesehatan dalam menyusun penelitian.
-- Membantu masyarakat Indonesia mendapatkan informasi kesehatan yang dapat dipercaya.
+## Untuk Siapa Ruang Riset Ners?
 
-## Prinsip redaksi
+- **Perawat dan tenaga kesehatan** yang ingin praktiknya selalu berpijak pada bukti ilmiah terbaru.
+- **Mahasiswa dan peneliti dari berbagai bidang ilmu** yang sedang menyusun skripsi, tesis, disertasi, maupun artikel ilmiah.
+- **Masyarakat umum** yang mencari informasi kesehatan yang dapat dipercaya.
 
-Setiap artikel kami susun dengan merujuk pada sumber yang dapat dipertanggungjawabkan, seperti jurnal ilmiah, pedoman resmi Kementerian Kesehatan RI, dan organisasi kesehatan internasional. Rujukan dicantumkan di akhir artikel agar pembaca dapat menelusuri sumber aslinya.
+## Apa yang Kami Sajikan
 
-Bila Anda menemukan kekeliruan, silakan hubungi kami melalui halaman [Kontak](/p/kontak). Kami akan meninjau dan memperbaikinya.
+- **Berita dan informasi kesehatan** yang diolah dari sumber resmi dan hasil penelitian terkini.
+- **Ringkasan riset**: temuan penting dari jurnal ilmiah yang dijelaskan dengan bahasa sederhana.
+- **Panduan metodologi penelitian**: mulai dari merumuskan masalah, memilih desain studi, mengolah dan menganalisis data, hingga menulis publikasi ilmiah. Panduan ini dapat digunakan untuk riset di berbagai bidang, tidak terbatas pada keperawatan.
+- **Tips kesehatan praktis** yang dapat diterapkan dalam kehidupan sehari-hari.
 
-## Catatan penting
+## Prinsip Redaksi
 
-Konten di situs ini bersifat edukatif dan **tidak menggantikan** konsultasi, diagnosis, maupun pengobatan dari tenaga kesehatan profesional.
+1. **Berbasis bukti.** Setiap tulisan merujuk pada jurnal ilmiah, pedoman resmi Kementerian Kesehatan RI, atau organisasi kesehatan internasional.
+2. **Transparan.** Rujukan selalu dicantumkan di akhir artikel agar pembaca dapat menelusuri sumber aslinya.
+3. **Mudah dipahami.** Istilah teknis dijelaskan dengan bahasa sehari-hari tanpa mengurangi ketepatannya.
+4. **Terbuka terhadap koreksi.** Bila Anda menemukan kekeliruan, silakan hubungi kami melalui halaman [Kontak](/p/kontak). Setiap masukan akan kami tinjau dan perbaiki.
+
+## Tentang Pendiri
+
+**Ns. Hafizs Nasirun, S.Kep., M.Kep.**
+*Pendiri Ruang Riset Ners*
+
+Hafizs Nasirun adalah perawat komunitas dengan pengalaman lebih dari dua tahun memberikan pelayanan kesehatan primer di daerah terpencil dan kurang terlayani, termasuk wilayah 3T (terdepan, terluar, dan tertinggal). Pengalaman langsung di lapangan membentuk keahliannya dalam keperawatan kesehatan komunitas, promosi kesehatan, kolaborasi lintas sektor, serta asuhan keperawatan yang holistik dan sesuai dengan kebutuhan masyarakat.
+
+Saat ini ia sedang menempuh **Program Spesialis Keperawatan Komunitas** di Universitas Indonesia, setelah menyelesaikan **Magister Keperawatan** di universitas yang sama. Minat risetnya berfokus pada pengembangan solusi inovatif berbasis teknologi untuk meningkatkan derajat dan pemerataan kesehatan bagi kelompok rentan.
+
+Ruang Riset Ners ia dirikan dengan satu tujuan: menghadirkan bacaan kesehatan dan riset yang **jujur, akurat, dan bermanfaat**, agar ilmu pengetahuan dapat dinikmati oleh siapa saja.
+
+**Riwayat Pendidikan**
+
+- 2026–sekarang: Program Spesialis Keperawatan Komunitas (Sp.Kep.K.), Universitas Indonesia
+- 2024–2026: Magister Keperawatan (M.Kep.), Universitas Indonesia
+
+**Bidang Minat Riset**
+
+- Keperawatan Kesehatan Komunitas
+- Kesehatan Ibu dan Anak
+- Gizi Anak
+- Kecerdasan Artifisial (AI) dalam Kesehatan
+
+## Catatan Penting
+
+Seluruh konten di situs ini bersifat edukatif dan **tidak menggantikan** konsultasi, diagnosis, maupun pengobatan dari tenaga kesehatan profesional. Bila Anda memiliki keluhan kesehatan, segera hubungi dokter atau fasilitas kesehatan terdekat.
