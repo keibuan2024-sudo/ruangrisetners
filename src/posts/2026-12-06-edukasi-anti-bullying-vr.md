@@ -1,17 +1,22 @@
 ---
-title: "Lewat Virtual Reality, FIK UI Latih Siswa SMA Muhammadiyah 13 Jakarta Kendalikan Emosi untuk Cegah Perundungan"
-description: "Tim pengabdian masyarakat FIK UI mengajak 100 siswa SMA Muhammadiyah 13 Jakarta berlatih regulasi emosi lewat virtual reality untuk mencegah perundungan."
-date: 2026-12-06T06:00:00+07:00
+title: >-
+  Lewat Virtual Reality, FIK UI Latih Siswa SMA Muhammadiyah 13 Jakarta
+  Kendalikan Emosi untuk Cegah Perundungan
+description: >-
+  Tim pengabdian masyarakat FIK UI mengajak 100 siswa SMA Muhammadiyah 13
+  Jakarta berlatih regulasi emosi lewat virtual reality untuk mencegah
+  perundungan.
+date: 2026-12-06T06:00
 tags:
   - Pengabdian Masyarakat
-author: "Redaksi Ruang Riset Ners"
-image: /images/pengabdian-vr-anti-bullying.jpg
-imageAlt: "Foto bersama tim FIK UI, guru, dan siswa SMA Muhammadiyah 13 Jakarta dengan spanduk Edukasi Anti-Bullying Berbasis Virtual Reality"
-imageCaption: "Tim pengabdian masyarakat FIK UI bersama guru dan siswa SMA Muhammadiyah 13 Jakarta seusai kegiatan edukasi anti-bullying berbasis virtual reality, Selasa (13/10/2026)."
-disclaimer: false
+image: /images/pengabdian-vr-anti-bullying.jpeg
+imageAlt: >-
+  Foto bersama tim FIK UI, guru, dan siswa SMA Muhammadiyah 13 Jakarta dengan
+  spanduk Edukasi Anti-Bullying Berbasis Virtual Reality
+author: Redaksi Ruang Riset Ners
+featured: false
 draft: true
 ---
-
 **Ringkasan:** Tim pengabdian masyarakat Fakultas Ilmu Keperawatan Universitas Indonesia (FIK UI) mengajak 100 siswa SMA Muhammadiyah 13 Jakarta berlatih mengenali dan mengendalikan emosi melalui teknologi *virtual reality* (VR). Kegiatan yang didukung Direktorat Pengabdian Masyarakat dan Inovasi Sosial (DPIS) UI dan bermitra dengan pengembang VR Perixa Batin ini juga melahirkan lima *peer educator* yang akan menjadi motor gerakan anti-perundungan di sekolah.
 
 **JAKARTA** — Ruang aula SMA Muhammadiyah 13 Jakarta, Selasa, 13 Oktober 2026, berubah menjadi ruang latihan yang tidak biasa. Bergantian, para siswa mengenakan *headset* VR, memejamkan mata sejenak, lalu mengikuti panduan latihan pernapasan di dunia virtual. Bukan permainan yang mereka cari, melainkan keterampilan sederhana yang sering terlupakan: cara menenangkan diri saat emosi memuncak.
