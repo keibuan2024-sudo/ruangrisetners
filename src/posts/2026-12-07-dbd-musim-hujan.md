@@ -4,7 +4,7 @@ description: "Kasus DBD cenderung naik saat musim hujan. Simak data terbaru Keme
 date: 2026-12-07T06:00:00+07:00
 tags:
   - Berita Kesehatan
-image: /images/dbd-musim-hujan.jpg
+image: /images/dbd-musim-hujan.jpg.jpg
 imageAlt: "Nyamuk Aedes aegypti penular demam berdarah dengue di dekat genangan air hujan"
 imageCaption: "Ilustrasi nyamuk Aedes aegypti (dibuat dengan AI)"
 author: "Redaksi Ruang Riset Ners"
