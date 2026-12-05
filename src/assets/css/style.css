@@ -533,3 +533,10 @@ ins.adsbygoogle[data-ad-status="unfilled"] { display: none !important; }
   .post-grid { display: block; }
   a { color: inherit; }
 }
+
+
+/* Tombol di dalam isi halaman/artikel (misalnya halaman Kontak) */
+.prose a.btn { color: #fff; text-decoration: none; font-family: var(--font-ui); font-size: .9375rem; line-height: 1.2; }
+.prose a.btn:hover { color: #fff; text-decoration: none; }
+[data-theme="dark"] .prose a.btn, [data-theme="dark"] .prose a.btn:hover { color: #062a26; }
+.prose .share-row { margin-top: 1em; }
