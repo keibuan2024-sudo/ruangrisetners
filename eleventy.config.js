@@ -245,7 +245,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("limit", (arr, n) => (arr || []).slice(0, n));
   eleventyConfig.addFilter("skip", (arr, n) => (arr || []).slice(n));
   eleventyConfig.addFilter("without", (arr, list) => {
-    const urls = new Set((list || []).map((p) => p.url));
+        const urls = new Set((list || []).filter(Boolean).map((p) => p.url));
     return (arr || []).filter((p) => !urls.has(p.url));
   });
   eleventyConfig.addFilter("withTag", (arr, tag) => (arr || []).filter((p) => (p.data.tags || []).includes(tag)));
