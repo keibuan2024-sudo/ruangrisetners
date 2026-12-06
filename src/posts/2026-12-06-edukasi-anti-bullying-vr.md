@@ -15,7 +15,7 @@ imageAlt: >-
   spanduk Edukasi Anti-Bullying Berbasis Virtual Reality
 author: Redaksi Ruang Riset Ners
 featured: false
-draft: true
+draft: false
 ---
 **Ringkasan:** Tim pengabdian masyarakat Fakultas Ilmu Keperawatan Universitas Indonesia (FIK UI) mengajak 100 siswa SMA Muhammadiyah 13 Jakarta berlatih mengenali dan mengendalikan emosi melalui teknologi *virtual reality* (VR). Kegiatan yang didukung Direktorat Pengabdian Masyarakat dan Inovasi Sosial (DPIS) UI dan bermitra dengan pengembang VR Perixa Batin ini juga melahirkan lima *peer educator* yang akan menjadi motor gerakan anti-perundungan di sekolah.
 
