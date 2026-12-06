@@ -42,7 +42,6 @@
         {%- set turl = "/kategori/" + t.slug + "/" -%}
         <li><a class="chip" href="{{ turl }}" style="--h: {{ t.name | hue }}"{% if page.url == turl %} aria-current="page"{% endif %}>{{ t.name }}</a></li>
         {% endfor %}
-<li><a class="chip" href="/p/pengabdian-masyarakat" style="--h: 200"{% if page.url == "/p/pengabdian-masyarakat.html" %} aria-current="page"{% endif %}>Pengabdian Masyarakat</a></li>
       </ul>
     </div>
   </nav>
