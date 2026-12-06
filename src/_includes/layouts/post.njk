@@ -47,6 +47,7 @@ bodyClass: is-post
           <time datetime="{{ page.date | isoDate }}" itemprop="datePublished">{{ page.date | tanggal }}</time>
           {% if updated %}<span aria-hidden="true">·</span><span>Diperbarui <time datetime="{{ updated | isoDate }}" itemprop="dateModified">{{ updated | tanggal }}</time></span>{% endif %}
           <span aria-hidden="true">·</span><span>{{ readMinutes }} menit baca</span>
+          <span class="views-wrap" data-views-path="{{ page.url }}" style="display:none"><span aria-hidden="true">·</span><span><span class="views-num">0</span> kali dibaca</span></span><script src="/assets/js/views.js" defer></script>
         </span>
       </div>
       <div class="reader-tools" role="group" aria-label="Ukuran teks">
