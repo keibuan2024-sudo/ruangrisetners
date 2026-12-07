@@ -8,7 +8,7 @@ image: /images/dbd-musim-hujan.jpg.jpg
 imageAlt: "Nyamuk Aedes aegypti penular demam berdarah dengue di dekat genangan air hujan"
 imageCaption: "Ilustrasi nyamuk Aedes aegypti (dibuat dengan AI)"
 author: "Redaksi Ruang Riset Ners"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Kementerian Kesehatan mencatat 98.946 kasus demam berdarah dengue (DBD) dan 265 kematian sepanjang Januari–Oktober 2026. Musim hujan yang kini dimulai memperbanyak genangan air tempat nyamuk *Aedes* berkembang biak, sehingga risiko penularan biasanya ikut naik hingga awal tahun. Artikel ini menjelaskan alasannya, tanda bahaya yang wajib dikenali, dan langkah pencegahan yang terbukti bermanfaat.
