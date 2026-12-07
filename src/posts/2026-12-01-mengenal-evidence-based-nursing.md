@@ -1,19 +1,23 @@
 ---
-title: "Mengenal Evidence-Based Nursing: Cara Perawat Mengambil Keputusan Berbasis Bukti"
-description: "Evidence-based nursing memadukan hasil riset terbaik, keahlian klinis, dan nilai pasien. Begini konsep, bukti manfaat, dan langkah penerapannya di ruang perawatan."
+title: >-
+  Mengenal Evidence-Based Nursing: Cara Perawat Mengambil Keputusan Berbasis
+  Bukti
+description: >-
+  Evidence-based nursing memadukan hasil riset terbaik, keahlian klinis, dan
+  nilai pasien. Begini konsep, bukti manfaat, dan langkah penerapannya di ruang
+  perawatan.
 date: 2026-12-01T08:00
-updated: 2026-12-06
 tags:
   - Riset Keperawatan
   - Metodologi Penelitian
-author: "Redaksi Ruang Riset Ners"
 image: /images/evidence-based-nursing.jpg
-imageAlt: "Perawat membaca hasil penelitian di tablet sebelum mengambil keputusan asuhan bersama pasien dan keluarga"
-imageCaption: "Ilustrasi dibuat dengan AI"
-featured: true
-disclaimer: false
+imageAlt: >-
+  Perawat membaca hasil penelitian di tablet sebelum mengambil keputusan asuhan
+  bersama pasien dan keluarga
+author: Redaksi Ruang Riset Ners
+featured: false
+draft: false
 ---
-
 **Ringkasan:** Evidence-based nursing (EBN) membantu perawat mengambil keputusan klinis berdasarkan bukti ilmiah terbaik, bukan hanya kebiasaan ruangan. Artikel ini menjelaskan konsep EBN, bukti manfaatnya bagi pasien dan rumah sakit, lima langkah penerapannya, hambatan yang sering muncul, serta strategi yang terbukti membantu.
 
 *Ditinjau oleh: Ns. Hafizs Nasirun, S.Kep., M.Kep.*
