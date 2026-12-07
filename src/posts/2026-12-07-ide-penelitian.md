@@ -1,17 +1,19 @@
 ---
-title: "Cara Menemukan Ide Penelitian dari Masalah di Lapangan"
-description: "Panduan 6 langkah menemukan ide penelitian dari masalah nyata di lapangan, lengkap dengan kerangka PICO, kriteria FINER, dan contoh kasus nyata."
-date: 2026-12-07T12:00:00+07:00
+title: Cara Menemukan Ide Penelitian dari Masalah di Lapangan
+description: >-
+  Panduan 6 langkah menemukan ide penelitian dari masalah nyata di lapangan,
+  lengkap dengan kerangka PICO, kriteria FINER, dan contoh kasus nyata.
+date: 2026-12-07T12:00
 tags:
   - Metodologi Penelitian
-author: "Redaksi Ruang Riset Ners"
 image: /images/ide-penelitian.jpg
-imageAlt: "Ilustrasi alur menemukan ide penelitian, dari observasi lapangan hingga merumuskan masalah"
-imageCaption: "Ilustrasi dibuat dengan AI"
-disclaimer: false
+imageAlt: >-
+  Ilustrasi alur menemukan ide penelitian, dari observasi lapangan hingga
+  merumuskan masalah
+author: Redaksi Ruang Riset Ners
+featured: true
 draft: false
 ---
-
 **Ringkasan:** Ide penelitian yang kuat jarang datang dari melamun di depan laptop. Ide itu biasanya lahir dari masalah nyata yang Anda lihat sendiri di bangsal, puskesmas, posyandu, sekolah, atau komunitas. Artikel ini memandu Anda dalam enam langkah, dari mencatat keresahan di lapangan hingga menguji ide dengan kriteria FINER, lengkap dengan contoh kasus.
 
 *Seri "Memulai Penelitian" #1 · Ditinjau oleh: Ns. Hafizs Nasirun, S.Kep., M.Kep.*
