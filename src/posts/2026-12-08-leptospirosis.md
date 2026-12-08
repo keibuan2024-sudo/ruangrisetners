@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/leptospirosis.jpg
 imageAlt: "Warga memakai sepatu bot dan sarung tangan saat membersihkan rumah dari lumpur sisa banjir"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Leptospirosis, yang dikenal warga sebagai "penyakit kencing tikus", cenderung meningkat setelah banjir. Gejala awalnya mirip demam biasa sehingga sering terlambat dikenali, padahal keterlambatan berobat dapat berakibat fatal. Artikel ini menjelaskan cara penularannya, gejala yang perlu diwaspadai, dan kapan Anda harus segera ke fasilitas kesehatan.
