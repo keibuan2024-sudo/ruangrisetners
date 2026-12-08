@@ -9,7 +9,7 @@ image: /images/rumusan-masalah-penelitian.jpg
 imageAlt: "Infografis corong merumuskan masalah penelitian dari topik umum hingga pertanyaan penelitian yang spesifik dan bisa diteliti"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Rumusan masalah adalah "kompas" penelitian. Bila rumusan masalahnya kabur, tujuan, desain, sampel, hingga analisis datanya ikut kabur. Artikel ini menjelaskan perbedaan masalah penelitian dan pertanyaan penelitian, lima komponen rumusan masalah yang kuat, contoh sebelum dan sesudah perbaikan, serta daftar periksa sebelum Anda mengajukannya ke pembimbing.
