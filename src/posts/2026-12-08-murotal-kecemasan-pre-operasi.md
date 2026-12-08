@@ -9,7 +9,7 @@ image: /images/murotal-kecemasan-pre-operasi.jpg
 imageAlt: "Perawat membantu pasien memakai headphone untuk mendengarkan murotal sebelum operasi"
 imageCaption: "Ilustrasi dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Terapi murotal, yaitu mendengarkan lantunan ayat Al-Qur'an, termasuk intervensi mandiri yang paling sering diteliti mahasiswa keperawatan di Indonesia. Artikel ini merangkum lima studi yang terindeks PubMed dalam lima tahun terakhir. Hasilnya cukup menjanjikan untuk menurunkan kecemasan dan nyeri, tetapi kualitas buktinya masih perlu diperkuat. Di bagian akhir, kami menjabarkan cara menerapkannya secara aman dan etis.
