@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/diare-musim-hujan.jpg
 imageAlt: "Ibu memberikan larutan oralit kepada anak yang sedang diare di rumah saat musim hujan"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Diare termasuk penyakit yang paling sering muncul saat musim hujan. Hingga pertengahan November 2026, Kementerian Kesehatan mencatat 3,9 juta kasus diare akut. Artikel ini menjelaskan mengapa hujan dan banjir membuat diare lebih mudah menular, tanda dehidrasi yang harus diwaspadai, serta langkah penanganan dan pencegahan yang dianjurkan.
