@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/isi-kotak-p3k.jpg
 imageAlt: "Infografis daftar isi kotak P3K rumah tangga: kasa steril, plester, perban, antiseptik, sarung tangan, termometer, dan oralit"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: flase
+draft: false
 ---
 
 **Ringkasan:** Luka gores, luka bakar ringan, demam, atau diare bisa terjadi kapan saja di rumah, termasuk di malam hari ketika apotek sudah tutup. Kotak P3K yang lengkap dan tertata membantu Anda bertindak cepat dan benar. Berikut daftar isi yang wajib ada, cara menyimpannya, dan kesalahan umum yang sebaiknya dihindari.
