@@ -9,7 +9,7 @@ image: /images/tujuan-penelitian.jpg
 imageAlt: "Infografis hubungan rumusan masalah, tujuan umum, tujuan khusus, hipotesis, dan analisis data dalam penelitian"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Tujuan penelitian adalah janji peneliti kepada pembaca tentang apa yang akan dihasilkan. Banyak proposal tertahan di meja pembimbing karena tujuan umum dan tujuan khususnya tidak sejalan, terlalu kabur, atau memakai kata kerja yang tidak bisa diukur. Artikel ini menjelaskan perbedaan keduanya, kaidah SMART, daftar kata kerja yang tepat, contoh lengkap, dan kesalahan yang paling sering terjadi.
