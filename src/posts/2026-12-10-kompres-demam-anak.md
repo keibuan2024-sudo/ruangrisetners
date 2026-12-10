@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/kompres-demam-anak.jpg
 imageAlt: "Perawat mengajarkan ibu memberi kompres air hangat pada lipatan ketiak anak yang demam"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Kompres adalah tindakan pertama yang dilakukan banyak orang tua dan perawat saat anak demam. Namun, mana yang lebih tepat: kompres hangat atau kompres dingin? Artikel ini merangkum lima studi PubMed terbaru serta rekomendasi IDAI dan NICE. Kesimpulannya cukup mengejutkan: tujuan utama penanganan demam ternyata bukan sekadar menurunkan angka di termometer.
