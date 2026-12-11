@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/air-minum-aman.jpg
 imageAlt: "Infografis 9 langkah memastikan air minum aman saat banjir, dari merebus air hingga menyimpan dalam wadah tertutup"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Saat musim hujan dan banjir, sumur dan sumber air rumah tangga mudah tercemar kotoran dan kuman. Air yang tampak jernih belum tentu aman diminum. Artikel ini merangkum sembilan langkah praktis untuk memastikan air minum keluarga tetap aman, berdasarkan panduan Kemenkes, WHO, CDC, dan hasil penelitian terbaru.
