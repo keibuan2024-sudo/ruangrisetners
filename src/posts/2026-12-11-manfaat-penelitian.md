@@ -9,7 +9,7 @@ image: /images/manfaat-penelitian.jpg
 imageAlt: "Infografis rumus menulis manfaat penelitian: siapa pengguna, apa yang digunakan, dan untuk keputusan apa"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** "Hasil penelitian ini diharapkan dapat menjadi bahan masukan bagi institusi." Kalimat ini muncul di ribuan proposal, tetapi hampir tidak mengatakan apa-apa. Artikel ini membahas mengapa bagian manfaat sering terasa klise, rumus sederhana untuk menulisnya secara konkret, contoh sebelum dan sesudah perbaikan, serta daftar periksa sebelum proposal diserahkan.
