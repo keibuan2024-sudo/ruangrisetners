@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/gejala-tbc.jpg
 imageAlt: "Perawat puskesmas mendampingi pasien TBC minum obat sambil mencatat di kartu pengobatan"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Indonesia masih menjadi negara dengan jumlah kasus tuberkulosis (TBC) terbanyak kedua di dunia. Kabar baiknya, TBC bisa disembuhkan dan obatnya tersedia gratis di puskesmas. Kuncinya ada dua: mengenali gejalanya sejak dini dan minum obat sampai tuntas, meskipun badan sudah terasa sehat.
