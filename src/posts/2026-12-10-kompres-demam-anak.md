@@ -1,16 +1,20 @@
 ---
 title: "Apa Kata Riset: Kompres Hangat vs Kompres Dingin untuk Demam Anak"
-description: "Kompres hangat atau dingin untuk demam anak? Simak ringkasan riset PubMed terbaru, rekomendasi IDAI dan NICE, serta implikasinya bagi praktik keperawatan."
-date: 2026-12-10T12:00:00+07:00
+description: >-
+  Kompres hangat atau dingin untuk demam anak? Simak ringkasan riset PubMed
+  terbaru, rekomendasi IDAI dan NICE, serta implikasinya bagi praktik
+  keperawatan.
+date: 2026-12-10T12:00
 tags:
   - Riset Keperawatan
-author: "Redaksi Ruang Riset Ners"
 image: /images/kompres-demam-anak.jpg
-imageAlt: "Perawat mengajarkan ibu memberi kompres air hangat pada lipatan ketiak anak yang demam"
-imageCaption: "Ilustrasi dibuat dengan AI"
+imageAlt: >-
+  Perawat mengajarkan ibu memberi kompres air hangat pada lipatan ketiak anak
+  yang demam
+author: Redaksi Ruang Riset Ners
+featured: true
 draft: false
 ---
-
 **Ringkasan:** Kompres adalah tindakan pertama yang dilakukan banyak orang tua dan perawat saat anak demam. Namun, mana yang lebih tepat: kompres hangat atau kompres dingin? Artikel ini merangkum lima studi PubMed terbaru serta rekomendasi IDAI dan NICE. Kesimpulannya cukup mengejutkan: tujuan utama penanganan demam ternyata bukan sekadar menurunkan angka di termometer.
 
 *Seri "Apa Kata Riset" · Ditinjau oleh: Ns. Hafizs Nasirun, S.Kep., M.Kep.*
