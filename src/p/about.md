@@ -29,11 +29,12 @@ Kami ingin menjadi **rujukan bacaan yang berintegritas tinggi**: tempat Anda men
 
 ## Tentang Pendiri
 
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:18px;border:1px solid var(--border);border-radius:14px;margin:12px 0 20px">
-  <img src="/images/hafizs-nasirun.jpg" alt="Foto Ns. Hafizs Nasirun, S.Kep., M.Kep., pendiri Ruang Riset Ners" width="120" height="120" loading="lazy" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0">
+<div style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:24px 18px;border:1px solid var(--border);border-radius:14px;margin:12px 0 20px">
+  <img src="/images/hafizs-nasirun.jpg" alt="Foto Ns. Hafizs Nasirun, S.Kep., M.Kep., pendiri Ruang Riset Ners" width="150" height="150" loading="lazy" style="width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0;border:4px solid var(--border)">
   <div>
-    <p style="margin:0"><strong>Ns. Hafizs Nasirun, S.Kep., M.Kep.</strong><br><em>Pendiri Ruang Riset Ners</em></p>
-    <p style="margin:10px 0 0">🆔 <a href="https://orcid.org/0009-0004-7405-7672" target="_blank" rel="noopener me">ORCID</a> &nbsp;·&nbsp; 🎓 <a href="https://scholar.google.com/citations?user=jjitmLUAAAAJ&hl=id" target="_blank" rel="noopener me">Google Scholar</a></p>
+    <p style="margin:0;font-size:1.15rem"><strong>Ns. Hafizs Nasirun, S.Kep., M.Kep.</strong></p>
+    <p style="margin:4px 0 0"><em>Pendiri Ruang Riset Ners</em></p>
+    <p style="margin:12px 0 0">🆔 <a href="https://orcid.org/0009-0004-7405-7672" target="_blank" rel="noopener me">ORCID</a> &nbsp;·&nbsp; 🎓 <a href="https://scholar.google.com/citations?user=jjitmLUAAAAJ&hl=id" target="_blank" rel="noopener me">Google Scholar</a></p>
   </div>
 </div>
 
