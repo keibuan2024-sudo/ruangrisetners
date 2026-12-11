@@ -29,8 +29,13 @@ Kami ingin menjadi **rujukan bacaan yang berintegritas tinggi**: tempat Anda men
 
 ## Tentang Pendiri
 
-**Ns. Hafizs Nasirun, S.Kep., M.Kep.**
-*Pendiri Ruang Riset Ners*
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:18px;border:1px solid var(--border);border-radius:14px;margin:12px 0 20px">
+  <img src="/images/hafizs-nasirun.jpg" alt="Foto Ns. Hafizs Nasirun, S.Kep., M.Kep., pendiri Ruang Riset Ners" width="120" height="120" loading="lazy" style="width:120px;height:120px;border-radius:50%;object-fit:cover;margin:0">
+  <div>
+    <p style="margin:0"><strong>Ns. Hafizs Nasirun, S.Kep., M.Kep.</strong><br><em>Pendiri Ruang Riset Ners</em></p>
+    <p style="margin:10px 0 0">🆔 <a href="https://orcid.org/0009-0004-7405-7672" target="_blank" rel="noopener me">ORCID</a> &nbsp;·&nbsp; 🎓 <a href="https://scholar.google.com/citations?user=jjitmLUAAAAJ&hl=id" target="_blank" rel="noopener me">Google Scholar</a></p>
+  </div>
+</div>
 
 Hafizs Nasirun adalah perawat komunitas dengan pengalaman lebih dari dua tahun memberikan pelayanan kesehatan primer di daerah terpencil dan kurang terlayani, termasuk wilayah 3T (terdepan, terluar, dan tertinggal). Pengalaman langsung di lapangan membentuk keahliannya dalam keperawatan kesehatan komunitas, promosi kesehatan, kolaborasi lintas sektor, serta asuhan keperawatan yang holistik dan sesuai dengan kebutuhan masyarakat.
 
@@ -53,3 +58,22 @@ Ruang Riset Ners ia dirikan dengan satu tujuan: menghadirkan bacaan kesehatan da
 ## Catatan Penting
 
 Seluruh konten di situs ini bersifat edukatif dan **tidak menggantikan** konsultasi, diagnosis, maupun pengobatan dari tenaga kesehatan profesional. Bila Anda memiliki keluhan kesehatan, segera hubungi dokter atau fasilitas kesehatan terdekat.
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hafizs Nasirun",
+  "honorificPrefix": "Ns.",
+  "honorificSuffix": "S.Kep., M.Kep.",
+  "jobTitle": "Pendiri Ruang Riset Ners",
+  "image": "https://www.ruangrisetners.com/images/hafizs-nasirun.jpg",
+  "url": "https://www.ruangrisetners.com/p/about",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Indonesia" },
+  "knowsAbout": ["Keperawatan Kesehatan Komunitas", "Kesehatan Ibu dan Anak", "Gizi Anak", "Kecerdasan Artifisial dalam Kesehatan"],
+  "sameAs": [
+    "https://orcid.org/0009-0004-7405-7672",
+    "https://scholar.google.com/citations?user=jjitmLUAAAAJ"
+  ]
+}
+</script>
