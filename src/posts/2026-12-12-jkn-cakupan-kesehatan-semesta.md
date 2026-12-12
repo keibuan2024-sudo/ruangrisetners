@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/jkn-cakupan-kesehatan-semesta.jpg
 imageAlt: "Warga menunjukkan kartu JKN digital di aplikasi ponsel saat mendaftar di loket puskesmas"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Setiap 12 Desember, dunia memperingati Hari Cakupan Kesehatan Semesta atau *Universal Health Coverage* (UHC) Day. Di Indonesia, hampir seluruh penduduk sudah terdaftar dalam Jaminan Kesehatan Nasional (JKN). Namun, terdaftar belum tentu terlindungi. Artikel ini membahas capaian JKN, celah yang masih ada, apa kata penelitian, dan langkah praktis agar Anda dan keluarga tetap terlindungi.
