@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/aromaterapi-lavender-tidur.jpg
 imageAlt: "Diffuser aromaterapi lavender di samping tempat tidur pasien dengan pencahayaan redup"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Aromaterapi lavender populer sebagai cara alami untuk tidur lebih nyenyak, dan sering diteliti dalam skripsi keperawatan. Namun, seberapa kuat buktinya? Artikel ini merangkum meta-analisis dan uji klinis PubMed lima tahun terakhir, termasuk studi yang hasilnya tidak bermakna, lalu membahas cara penggunaan yang aman dan implikasinya bagi praktik keperawatan.
