@@ -1,16 +1,19 @@
 ---
 title: "Apa Kata Riset: Relaksasi Benson untuk Nyeri Pascaoperasi"
-description: "Ringkasan riset relaksasi Benson untuk nyeri pascaoperasi: lima studi PubMed, langkah pelaksanaan, implikasi praktik, dan catatan kritis bagi perawat."
+description: >-
+  Ringkasan riset relaksasi Benson untuk nyeri pascaoperasi: lima studi PubMed,
+  langkah pelaksanaan, implikasi praktik, dan catatan kritis bagi perawat.
 date: 2026-12-12T12:00
 tags:
   - Riset Keperawatan
-author: "Redaksi Ruang Riset Ners"
 image: /images/relaksasi-benson.jpg
-imageAlt: "Perawat membimbing pasien pascaoperasi melakukan relaksasi Benson dengan mata terpejam dan napas perlahan di tempat tidur"
-imageCaption: "Ilustrasi dibuat dengan AI"
+imageAlt: >-
+  Perawat membimbing pasien pascaoperasi melakukan relaksasi Benson dengan mata
+  terpejam dan napas perlahan di tempat tidur
+author: Redaksi Ruang Riset Ners
+featured: true
 draft: false
 ---
-
 **Ringkasan:** Relaksasi Benson adalah salah satu teknik nonfarmakologis yang paling sering diteliti mahasiswa keperawatan di Indonesia. Tekniknya sederhana, murah, dan bisa dilakukan di tempat tidur pasien. Artikel ini merangkum lima studi PubMed terbaru tentang relaksasi Benson pada pasien pascaoperasi, menjelaskan cara melakukannya, serta implikasi dan batasannya bagi praktik keperawatan.
 
 *Seri "Apa Kata Riset" · Ditinjau oleh: Ns. Hafizs Nasirun, S.Kep., M.Kep.*
