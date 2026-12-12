@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/relaksasi-benson.jpg
 imageAlt: "Perawat membimbing pasien pascaoperasi melakukan relaksasi Benson dengan mata terpejam dan napas perlahan di tempat tidur"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Relaksasi Benson adalah salah satu teknik nonfarmakologis yang paling sering diteliti mahasiswa keperawatan di Indonesia. Tekniknya sederhana, murah, dan bisa dilakukan di tempat tidur pasien. Artikel ini merangkum lima studi PubMed terbaru tentang relaksasi Benson pada pasien pascaoperasi, menjelaskan cara melakukannya, serta implikasi dan batasannya bagi praktik keperawatan.
