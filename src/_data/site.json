@@ -26,6 +26,7 @@
   ],
   "footerPages": [
     { "label": "Tentang Kami", "url": "/p/about.html" },
+    { "label": "Katalog Buku", "url": "/p/katalog-buku.html" },
     { "label": "Kontak", "url": "/p/kontak.html" },
     { "label": "Kebijakan Privasi", "url": "/p/privacy-policy.html" },
     { "label": "Disclaimer", "url": "/p/disclaimer.html" },
