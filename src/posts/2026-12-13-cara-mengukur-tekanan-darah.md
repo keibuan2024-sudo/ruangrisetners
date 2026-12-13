@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/cara-mengukur-tekanan-darah.jpg
 imageAlt: "Infografis posisi duduk yang benar saat mengukur tekanan darah: punggung bersandar, kaki menapak, lengan bertumpu setinggi jantung"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Mengukur tekanan darah di rumah membantu mendeteksi hipertensi lebih awal dan memantau pengobatan. Namun, hasilnya bisa meleset jauh bila caranya salah, misalnya manset tidak sesuai ukuran atau lengan tidak ditopang. Artikel ini membahas cara memilih alat, langkah pengukuran yang benar, kesalahan yang sering terjadi, dan kapan harus ke fasilitas kesehatan.
