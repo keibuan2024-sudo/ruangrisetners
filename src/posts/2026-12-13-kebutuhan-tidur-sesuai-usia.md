@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/kebutuhan-tidur-sesuai-usia.jpg
 imageAlt: "Infografis kebutuhan jam tidur dari bayi baru lahir hingga lansia"
 imageCaption: "Infografis dibuat dengan AI. Angka acuan lengkap ada pada tabel di artikel."
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Kebutuhan tidur setiap orang berbeda, terutama menurut usia. Bayi butuh tidur hampir sepanjang hari, sedangkan orang dewasa cukup 7–9 jam. Artikel ini menyajikan tabel kebutuhan tidur dari bayi hingga lansia, tanda-tanda kurang tidur, apa kata penelitian, serta 9 tips praktis agar tidur lebih berkualitas.
