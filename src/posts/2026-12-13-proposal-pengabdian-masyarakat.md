@@ -9,7 +9,7 @@ image: /images/proposal-pengabdian-masyarakat.jpg
 imageAlt: "Dosen, mahasiswa keperawatan, dan kader posyandu berdiskusi menyusun rencana kegiatan di balai desa"
 imageCaption: "Ilustrasi dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Pengabdian kepada masyarakat adalah salah satu Tridarma Perguruan Tinggi, tetapi proposalnya sering ditulis seperti "laporan penyuluhan" yang tidak berdampak. Artikel ini memandu dosen, mahasiswa, dan praktisi komunitas menyusun proposal pengabdian bidang kesehatan secara bertahap: dari analisis situasi bersama mitra, merumuskan solusi, menyusun metode dan evaluasi, hingga merancang keberlanjutan program.
