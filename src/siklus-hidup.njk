@@ -1,0 +1,56 @@
+---
+layout: layouts/base.njk
+eleventyExcludeFromCollections: true
+permalink: /siklus-hidup/index.html
+title: Siklus Hidup
+description: "Artikel kesehatan berbasis bukti untuk setiap tahap kehidupan: bayi dan balita, anak-anak, remaja, dewasa, hingga lansia."
+bodyClass: is-archive
+---
+{%- from "partials/macros.njk" import card with context -%}
+{% include "partials/siklus.njk" %}
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="/">Beranda</a></li><li aria-current="page"><span>Siklus Hidup</span></li></ol>
+  </nav>
+</div>
+
+<section class="wrap block">
+  <header class="archive-head">
+    <p class="eyebrow">Kesehatan Sepanjang Usia</p>
+    <h1>Siklus Hidup</h1>
+    <p class="sh-intro">Setiap tahap kehidupan punya kebutuhan kesehatan yang berbeda. Pilih tahap usia di bawah ini untuk membaca artikel yang paling sesuai, mulai dari bayi hingga lansia.</p>
+  </header>
+
+  <div class="sh-grid">
+    {% for t in siklusHidup %}
+    <a class="sh-card" href="/siklus-hidup/{{ t.slug }}/">
+      <div class="sh-media"><img src="{{ t.gambar }}" alt="Ilustrasi tahap usia {{ t.nama }}" width="480" height="600" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}"></div>
+      <div class="sh-label"><strong>{{ t.nama }}</strong><span>{{ t.rentang }}</span></div>
+    </a>
+    {% endfor %}
+  </div>
+
+  {% for t in siklusHidup %}
+  {%- set list = [] -%}
+  {%- for p in collections.posts -%}
+    {%- set s = p.fileSlug -%}
+    {%- if (s in t.artikel) or (p.data.siklus and (t.slug in p.data.siklus)) -%}{%- set list = (list.push(p), list) -%}{%- endif -%}
+  {%- endfor %}
+  <section class="sh-stage" aria-labelledby="sh-{{ t.slug }}">
+    <div class="sh-stage-head">
+      <div>
+        <h2 id="sh-{{ t.slug }}">{{ t.nama }} <small style="font-weight:600;color:var(--text-3);font-size:.7em">({{ t.rentang }})</small></h2>
+        <p>{{ t.ringkasan }}</p>
+      </div>
+      {% if list.length %}<a class="sh-more" href="/siklus-hidup/{{ t.slug }}/">Lihat semua ({{ list.length }}) →</a>{% endif %}
+    </div>
+    {% if list.length %}
+    <div class="grid grid-3">
+      {% for p in list | limit(3) %}{{ card(p, "grid") }}{% endfor %}
+    </div>
+    {% else %}
+    <p class="sh-empty">Artikel untuk tahap {{ t.nama | lower }} sedang disiapkan. Nantikan segera.</p>
+    {% endif %}
+  </section>
+  {% endfor %}
+</section>
