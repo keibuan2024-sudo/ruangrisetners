@@ -1,0 +1,17 @@
+{#- Deretan kartu Siklus Hidup untuk halaman Beranda -#}
+{% include "partials/siklus.njk" %}
+<section class="wrap block" aria-labelledby="siklus-title">
+  <div class="section-head">
+    <h2 id="siklus-title">Kesehatan Sesuai Usia</h2>
+    <a class="more" href="/siklus-hidup/">Lihat semua →</a>
+  </div>
+  <p class="sh-intro" style="margin:-4px 0 18px">Pilih tahap usia untuk membaca artikel kesehatan yang paling sesuai, mulai dari bayi hingga lansia.</p>
+  <div class="sh-grid">
+    {% for t in siklusHidup %}
+    <a class="sh-card" href="/siklus-hidup/{{ t.slug }}/">
+      <div class="sh-media"><img src="{{ t.gambar }}" alt="Ilustrasi tahap usia {{ t.nama }}" width="480" height="600" loading="lazy"></div>
+      <div class="sh-label"><strong>{{ t.nama }}</strong><span>{{ t.rentang }}</span></div>
+    </a>
+    {% endfor %}
+  </div>
+</section>
