@@ -35,7 +35,7 @@ bodyClass: is-home
       {% for p in sideList %}{{ card(p, "row") }}{% endfor %}
     </div>
   </section>
-
+  {% include "partials/siklus-beranda.njk" %}
   <div class="wrap">{{ ad(site, "atas", "auto", "ad-home") }}</div>
 
   {%- set rest = list | without(heroSet) -%}
