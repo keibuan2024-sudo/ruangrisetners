@@ -13,6 +13,7 @@
   },
   "menu": [
     { "label": "Beranda", "url": "/" },
+    { "label": "Siklus Hidup", "url": "/siklus-hidup/" },
     { "label": "Berita Kesehatan", "url": "/kategori/berita-kesehatan/" },
     { "label": "Riset Keperawatan", "url": "/kategori/riset-keperawatan/" },
     { "label": "Metodologi", "url": "/kategori/metodologi-penelitian/" },
