@@ -1,0 +1,53 @@
+---
+layout: layouts/base.njk
+eleventyExcludeFromCollections: true
+pagination:
+  data: siklusHidup
+  size: 1
+  alias: t
+permalink: "/siklus-hidup/{{ t.slug }}/index.html"
+eleventyComputed:
+  title: "Kesehatan {{ t.nama }} ({{ t.rentang }})"
+  description: "Artikel kesehatan untuk {{ t.nama | lower }} ({{ t.rentang }}): {{ t.ringkasan }}"
+  image: "{{ t.gambar }}"
+bodyClass: is-archive
+---
+{%- from "partials/macros.njk" import card with context -%}
+{% include "partials/siklus.njk" %}
+{%- set list = [] -%}
+{%- for p in collections.posts -%}
+  {%- set s = p.fileSlug -%}
+  {%- if (s in t.artikel) or (p.data.siklus and (t.slug in p.data.siklus)) -%}{%- set list = (list.push(p), list) -%}{%- endif -%}
+{%- endfor -%}
+<div class="wrap">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <ol><li><a href="/">Beranda</a></li><li><a href="/siklus-hidup/">Siklus Hidup</a></li><li aria-current="page"><span>{{ t.nama }}</span></li></ol>
+  </nav>
+</div>
+
+<section class="wrap block">
+  <header class="sh-hero">
+    <div class="sh-media"><img src="{{ t.gambar }}" alt="Ilustrasi tahap usia {{ t.nama }}" width="480" height="600"></div>
+    <div>
+      <p class="eyebrow">Siklus Hidup</p>
+      <h1>{{ t.nama }}</h1>
+      <span class="sh-age">{{ t.rentang }}</span>
+      <p class="sh-desc">{{ t.ringkasan }}</p>
+      <p class="sh-desc" style="margin-top:6px;font-size:.9rem">{{ list.length }} artikel</p>
+    </div>
+  </header>
+
+  <nav class="sh-tabs" aria-label="Tahap usia lainnya">
+    {% for x in siklusHidup %}
+    <a href="/siklus-hidup/{{ x.slug }}/"{% if x.slug == t.slug %} aria-current="page"{% endif %}>{{ x.nama }}</a>
+    {% endfor %}
+  </nav>
+
+  {% if list.length %}
+  <div class="grid grid-3">
+    {% for p in list %}{{ card(p, "grid", loop.first) }}{% endfor %}
+  </div>
+  {% else %}
+  <p class="sh-empty">Artikel untuk tahap {{ t.nama | lower }} sedang disiapkan. Nantikan segera.</p>
+  {% endif %}
+</section>
