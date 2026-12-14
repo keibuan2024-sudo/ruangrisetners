@@ -9,7 +9,7 @@ image: /images/kerangka-konsep.jpg
 imageAlt: "Infografis perbandingan kerangka teori yang luas dan kerangka konsep yang fokus pada variabel yang diteliti, beserta langkah membuatnya"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** "Ini kerangka teori atau kerangka konsep?" adalah pertanyaan yang sering muncul saat bimbingan. Keduanya tampak mirip karena sama-sama berbentuk bagan, tetapi fungsi dan isinya berbeda. Artikel ini menjelaskan perbedaan keduanya, langkah membuat masing-masing, contoh lengkap dari penelitian keperawatan, serta kesalahan yang paling sering membuat proposal dikembalikan pembimbing.
