@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/aktivitas-fisik-pemula.jpg
 imageAlt: "Infografis contoh jadwal aktivitas fisik mingguan untuk pemula, seperti jalan cepat, bersepeda, dan senam, untuk mencapai 150 menit per minggu"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** WHO menganjurkan orang dewasa melakukan aktivitas fisik intensitas sedang minimal 150 menit per minggu. Kedengarannya banyak, padahal itu sama dengan 30 menit sehari selama lima hari. Artikel ini menjelaskan apa yang dimaksud aktivitas fisik intensitas sedang, apa kata penelitian, contoh jadwal empat minggu untuk pemula, serta tips agar Anda tetap konsisten.
