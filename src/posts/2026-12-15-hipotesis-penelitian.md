@@ -9,7 +9,7 @@ image: /images/hipotesis-penelitian.jpg
 imageAlt: "Infografis perbandingan hipotesis nol (H0) dan hipotesis alternatif (Ha) beserta contoh penulisannya"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Hipotesis adalah jawaban sementara atas rumusan masalah yang akan diuji dengan data. Banyak mahasiswa bingung kapan menulis H0, kapan menulis Ha, dan apa arti "H0 ditolak". Artikel ini menjelaskan pengertian hipotesis, perbedaan H0 dan Ha, cara merumuskannya dari kerangka konsep, contoh lengkap, serta kesalahan yang paling sering ditemukan pembimbing.
