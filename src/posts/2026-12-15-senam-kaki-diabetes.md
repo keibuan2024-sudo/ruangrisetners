@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/senam-kaki-diabetes.jpg
 imageAlt: "Kaki lansia penyandang diabetes melakukan senam kaki sambil duduk, dengan judul Apa Kata Riset: Senam Kaki Diabetes untuk Mencegah Ulkus"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Senam kaki diabetes sudah lama diajarkan perawat di puskesmas dan rumah sakit di Indonesia. Namun, apakah latihan ini benar-benar mencegah luka (ulkus) di kaki? Artikel ini merangkum lima penelitian dan satu pedoman internasional terbaru, lalu menerjemahkannya menjadi langkah praktis bagi perawat, mahasiswa keperawatan, dan kader.
