@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/diabetes-tipe-2.jpg
 imageAlt: "Infografis faktor risiko diabetes melitus tipe 2 yang sering diabaikan dan anjuran cek gula darah"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Lebih dari satu dari sepuluh penduduk Indonesia berusia 15 tahun ke atas memiliki kadar gula darah yang masuk kategori diabetes, tetapi sebagian besar tidak mengetahuinya. Selain faktor yang sudah dikenal seperti usia dan kegemukan, ada faktor risiko yang sering luput, misalnya prediabetes, minuman manis, pola tidur, dan riwayat diabetes saat hamil. Artikel ini menjelaskan data terbaru, faktor-faktor risiko tersebut, dan kapan Anda perlu memeriksakan gula darah.
