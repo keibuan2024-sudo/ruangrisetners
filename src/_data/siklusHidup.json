@@ -5,13 +5,7 @@
     "rentang": "< 5 Tahun",
     "gambar": "/images/siklus-bayi-balita.jpg",
     "ringkasan": "Gizi, tumbuh kembang, imunisasi, dan penyakit yang sering dialami bayi dan balita.",
-    "artikel": [
-      "stunting",
-      "ispa-anak",
-      "kompres-demam-anak",
-      "diare-musim-hujan",
-      "kebutuhan-tidur-sesuai-usia"
-    ]
+    "artikel": []
   },
   {
     "slug": "anak",
@@ -19,14 +13,7 @@
     "rentang": "5–9 Tahun",
     "gambar": "/images/siklus-anak.jpg",
     "ringkasan": "Kebiasaan sehat, kebersihan diri, gizi seimbang, dan pencegahan penyakit pada anak usia sekolah.",
-    "artikel": [
-      "cuci-tangan-pakai-sabun",
-      "ispa-anak",
-      "kompres-demam-anak",
-      "dbd-musim-hujan",
-      "3m-plus",
-      "kebutuhan-tidur-sesuai-usia"
-    ]
+    "artikel": []
   },
   {
     "slug": "remaja",
@@ -34,12 +21,7 @@
     "rentang": "10–18 Tahun",
     "gambar": "/images/siklus-remaja.jpg",
     "ringkasan": "Kesehatan mental, pubertas, gizi, aktivitas fisik, dan pencegahan perundungan pada remaja.",
-    "artikel": [
-      "edukasi-anti-bullying-vr",
-      "kebutuhan-tidur-sesuai-usia",
-      "aktivitas-fisik-pemula",
-      "label-gizi"
-    ]
+    "artikel": []
   },
   {
     "slug": "dewasa",
@@ -47,18 +29,7 @@
     "rentang": "18–59 Tahun",
     "gambar": "/images/siklus-dewasa.jpg",
     "ringkasan": "Pencegahan penyakit tidak menular, kesehatan kerja, kesehatan jiwa, dan gaya hidup sehat.",
-    "artikel": [
-      "mengenal-tekanan-darah-normal",
-      "cara-mengukur-tekanan-darah",
-      "diabetes-tipe-2",
-      "kolesterol-normal",
-      "aktivitas-fisik-pemula",
-      "mengelola-stres-kerja",
-      "gejala-tbc",
-      "label-gizi",
-      "leptospirosis",
-      "kebutuhan-tidur-sesuai-usia"
-    ]
+    "artikel": []
   },
   {
     "slug": "lansia",
@@ -66,15 +37,6 @@
     "rentang": "60+ Tahun",
     "gambar": "/images/siklus-lansia.jpg",
     "ringkasan": "Penyakit kronis, stroke, kesehatan jantung dan ginjal, serta menjaga kemandirian di usia lanjut.",
-    "artikel": [
-      "gejala-stroke",
-      "gagal-ginjal-kronik",
-      "senam-kaki-diabetes",
-      "mengenal-tekanan-darah-normal",
-      "cara-mengukur-tekanan-darah",
-      "diabetes-tipe-2",
-      "kolesterol-normal",
-      "kebutuhan-tidur-sesuai-usia"
-    ]
+    "artikel": []
   }
 ]
