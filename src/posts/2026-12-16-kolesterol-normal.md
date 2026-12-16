@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/kolesterol-normal.jpg
 imageAlt: "Infografis kolesterol tinggi dengan ilustrasi jantung serta angka normal kolesterol total, LDL, dan HDL"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Kolesterol tinggi hampir tidak pernah menimbulkan keluhan, tetapi diam-diam merusak pembuluh darah dan meningkatkan risiko serangan jantung serta stroke. Data Survei Kesehatan Indonesia (SKI) 2023 menunjukkan bahwa hampir empat dari sepuluh penduduk berusia 15 tahun ke atas memiliki kolesterol total di atas batas yang diinginkan. Artikel ini menjelaskan angka kolesterol normal, cara membaca hasil pemeriksaan, faktor risikonya, dan langkah untuk menurunkannya.
