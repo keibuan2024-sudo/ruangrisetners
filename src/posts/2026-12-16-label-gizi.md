@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/label-gizi.jpg
 imageAlt: "Infografis cara mudah membaca label informasi nilai gizi dalam 1 menit, dengan contoh tabel gizi dan langkah membacanya"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Tabel Informasi Nilai Gizi di kemasan makanan dan minuman sering dilewati karena terlihat rumit. Padahal, cukup satu menit untuk mengetahui apakah sebuah produk tinggi gula, garam, atau lemak. Artikel ini membahas tujuh langkah praktis membaca label gizi, contoh perhitungan, dan tanda baru di kemasan yang perlu Anda kenali.
