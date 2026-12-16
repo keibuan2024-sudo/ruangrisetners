@@ -9,7 +9,7 @@ image: /images/definisi-operasional.jpg
 imageAlt: "Infografis definisi operasional variabel penelitian dengan contoh format tabel untuk skripsi"
 imageCaption: "Infografis dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Definisi operasional menjelaskan bagaimana sebuah variabel diukur dalam penelitian Anda: dengan alat apa, dengan cara apa, dan hasilnya dinyatakan dalam bentuk apa. Bagian ini sering dianggap formalitas, padahal definisi operasional yang kabur membuat data sulit dianalisis dan hasilnya sulit dibandingkan. Artikel ini menjelaskan pengertian, komponen tabel, langkah menyusun, contoh lengkap, dan kesalahan yang paling sering ditemukan pembimbing.
