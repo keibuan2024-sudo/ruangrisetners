@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/posisi-semi-fowler.jpg
 imageAlt: "Ilustrasi pasien sesak napas dalam posisi semi-Fowler di tempat tidur rumah sakit, dengan judul Apa Kata Riset"
 imageCaption: "Ilustrasi dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** "Posisikan semi-Fowler" adalah salah satu intervensi yang paling sering ditulis perawat untuk pasien sesak napas. Namun, seberapa kuat bukti ilmiahnya? Artikel ini merangkum enam penelitian terbaru tentang posisi tubuh dan fungsi pernapasan, menjelaskan apa yang sudah dan belum terbukti, lalu menerjemahkannya menjadi langkah praktis di ruang rawat maupun di rumah.
