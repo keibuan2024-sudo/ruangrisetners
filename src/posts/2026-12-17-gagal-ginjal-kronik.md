@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/gagal-ginjal-kronik.jpg
 imageAlt: "Infografis gagal ginjal kronik dengan ilustrasi ginjal dan tanda-tanda yang perlu diwaspadai"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Gagal ginjal kronik sering disebut "pembunuh senyap" karena hampir tidak bergejala sampai fungsi ginjal tinggal sedikit. Saat keluhan muncul, banyak pasien sudah berada pada stadium lanjut dan membutuhkan cuci darah. Artikel ini menjelaskan apa itu penyakit ginjal kronik, data terbarunya, siapa yang berisiko, tanda yang perlu diwaspadai, dan pemeriksaan sederhana untuk mendeteksinya lebih awal.
