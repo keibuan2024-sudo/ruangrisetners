@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/gejala-stroke.jpg
 imageAlt: "Infografis gejala stroke: senyum mencong, gerak melemah, dan bicara pelo, serta pesan segera ke rumah sakit dalam 4,5 jam"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Stroke datang tiba-tiba, dan setiap menit yang terlewat berarti makin banyak sel otak yang mati. Masalahnya, banyak pasien di Indonesia baru tiba di rumah sakit berjam-jam, bahkan berhari-hari, setelah gejala muncul. Artikel ini menjelaskan cara mengenali gejala stroke dengan rumus SeGeRa Ke RS, alasan pasien harus segera dibawa ke rumah sakit, apa yang boleh dan tidak boleh dilakukan keluarga, serta cara mencegahnya.
