@@ -9,7 +9,7 @@ image: /images/cara-mencari-jurnal-pubmed.jpg
 imageAlt: "Ilustrasi laptop yang menampilkan halaman pencarian PubMed dengan judul Cara Mencari Jurnal di PubMed, panduan langkah demi langkah untuk pemula"
 imageCaption: "Ilustrasi dibuat dengan AI"
 disclaimer: false
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Banyak mahasiswa membuka PubMed, mengetik satu kata kunci, lalu kewalahan dengan puluhan ribu hasil. Ada juga yang sebaliknya, tidak menemukan apa pun. Masalahnya bukan pada PubMed, melainkan pada strategi pencarian. Artikel ini memandu Anda langkah demi langkah, mulai dari memecah pertanyaan PICO menjadi kata kunci, memakai MeSH dan operator Boolean, menerapkan filter, sampai menyimpan dan mencatat hasil pencarian, lengkap dengan satu contoh kasus keperawatan.
