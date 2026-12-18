@@ -8,7 +8,7 @@ author: "Redaksi Ruang Riset Ners"
 image: /images/mengelola-stres-kerja.jpg
 imageAlt: "Infografis enam teknik napas dan relaksasi untuk mengelola stres kerja, dengan ilustrasi pekerja kantor memejamkan mata sambil bernapas tenang"
 imageCaption: "Infografis dibuat dengan AI"
-draft: true
+draft: false
 ---
 
 **Ringkasan:** Tenggat yang menumpuk, target yang tinggi, dan pekerjaan yang terbawa sampai rumah membuat stres kerja terasa biasa. Padahal, stres yang dibiarkan bisa mengganggu tidur, kesehatan, dan hubungan dengan keluarga. Kabar baiknya, ada teknik napas dan relaksasi sederhana yang bisa dilakukan dalam 5 menit, tanpa alat, dan didukung penelitian. Artikel ini membahas tanda stres kerja, enam teknik yang bisa langsung dipraktikkan, dan kapan perlu mencari bantuan.
