@@ -1,16 +1,19 @@
 ---
 title: "Mengelola Stres Kerja: 6 Teknik Napas dan Relaksasi Mudah"
-description: "Cara mengelola stres kerja dengan 6 teknik napas dan relaksasi sederhana berbasis riset, rutinitas 5 menit sehari, dan kapan perlu mencari bantuan."
+description: >-
+  Cara mengelola stres kerja dengan 6 teknik napas dan relaksasi sederhana
+  berbasis riset, rutinitas 5 menit sehari, dan kapan perlu mencari bantuan.
 date: 2026-12-18T19:00
 tags:
   - Tips Sehat
-author: "Redaksi Ruang Riset Ners"
 image: /images/mengelola-stres-kerja.jpg
-imageAlt: "Infografis enam teknik napas dan relaksasi untuk mengelola stres kerja, dengan ilustrasi pekerja kantor memejamkan mata sambil bernapas tenang"
-imageCaption: "Infografis dibuat dengan AI"
+imageAlt: >-
+  Infografis enam teknik napas dan relaksasi untuk mengelola stres kerja, dengan
+  ilustrasi pekerja kantor memejamkan mata sambil bernapas tenang
+author: Redaksi Ruang Riset Ners
+featured: true
 draft: false
 ---
-
 **Ringkasan:** Tenggat yang menumpuk, target yang tinggi, dan pekerjaan yang terbawa sampai rumah membuat stres kerja terasa biasa. Padahal, stres yang dibiarkan bisa mengganggu tidur, kesehatan, dan hubungan dengan keluarga. Kabar baiknya, ada teknik napas dan relaksasi sederhana yang bisa dilakukan dalam 5 menit, tanpa alat, dan didukung penelitian. Artikel ini membahas tanda stres kerja, enam teknik yang bisa langsung dipraktikkan, dan kapan perlu mencari bantuan.
 
 *Ditinjau oleh: Ns. Hafizs Nasirun, S.Kep., M.Kep.*
