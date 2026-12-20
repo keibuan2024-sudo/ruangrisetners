@@ -10,7 +10,7 @@ imageAlt: "Ilustrasi ibu menyusui bayinya didampingi ayah, dengan judul ASI Eksk
 imageCaption: "Infografis dibuat dengan AI"
 siklus:
   - bayi-balita
-draft: true
+draft: false
 ---
 
 **Ringkasan:** ASI eksklusif berarti bayi hanya mendapat ASI selama 6 bulan pertama, tanpa air putih, madu, susu formula, atau makanan lain. Cakupannya di Indonesia terus membaik, tetapi masih banyak ibu yang berhenti di tengah jalan karena merasa ASI-nya kurang, harus kembali bekerja, atau kurang mendapat dukungan. Panduan ini menjelaskan langkah praktis sejak hari pertama sampai bayi berusia 6 bulan, cara mengetahui bayi cukup ASI, peran ayah, dan kapan Ayah Bunda perlu segera ke fasilitas kesehatan.
